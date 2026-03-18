@@ -1,0 +1,60 @@
+/*
+This file will hold the general styling for the web application
+*/
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+#logo {
+    float: left;
+    height: 50px;
+    background: #ff0000;
+    width: 30%;
+}
+
+#menu {
+    float: right;
+    height: 50px;
+    background: #06440e;
+    width: 70%;
+}
+
+.clear {
+    clear: both;
+}
+
+#banner {
+    background: #2f2f2f;
+    height: 500px;
+}
+
+.main-content {
+    background: #fff;
+    height: 1000px;
+}
+
+#logo-footer {
+    float: left;
+    background: #2600ff;
+    height: 150px;
+    width: 40%;
+}
+
+#menu-footer {
+    float: right;
+    background: #f2ff00;
+    height: 150px;
+    width: 60%;
+}
+
+#copyright {
+    background: #ff00bb;
+    height: 50px;
+}
+
+.container {
+    width: 1200px;
+    margin: 10px auto;
+}
